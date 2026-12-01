@@ -1,0 +1,108 @@
+*{
+    margin:0;
+    padding: 0;
+}
+header{
+    font-family: sans-serif;
+
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:0 2%;
+    background-color: mediumpurple;
+    color:white;
+    height:15vh;
+}
+ul li{
+    list-style: none;
+    display:inline-block;
+    margin-left: 50px;
+}
+.links ul li a{
+    display: inline-block;
+    color:white;
+    text-decoration: none;
+}
+
+.portfolio {
+    background-color: gainsboro;
+    color: black;
+    padding: 8px 18px;
+    border-radius: 10px;
+}
+
+.portfolio:hover {
+    background-color: cornflowerblue;
+}
+
+.contact {
+    background-color: blue;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 10px;
+}
+
+.contact:hover {
+    background-color: cornflowerblue;
+}
+.waw{
+    font-size: clamp(2.4rem, 5.2vw, 4.35rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    max-width: 1500px;
+    padding-left: 20px;
+    padding:10% 5% 0% 10%;
+    animation: lion 5s steps(37) infinite;
+    white-space: nowrap;
+    overflow: hidden;
+    font-family: Gill sans MT;
+}
+@keyframes lion{
+    from{
+        width: 0ch;
+    }
+    to{
+        width: 37ch;
+    }
+}
+.logo{
+    font-size: 30px;
+    padding-left: 20px;
+    font-family: Gill sans MT;
+}
+.jim{
+    font-size: clamp(2.4rem, 5.2vw, 4.35rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    max-width: 960px;
+    padding-left: 20px;
+    padding:2% 2% 0% 10%;
+    font-family: Gill sans MT;
+}
+main{
+    background-color: tomato;
+    height: 80vh;
+}
+.lol{
+    padding:12px;
+    color:white;
+    outline: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 2%;
+    text-align: center;
+    background: blue;
+    width: 150px;
+    font-weight: 900;
+}
+input{
+    margin-left: 155px;
+    padding: 12px;
+    width: 300px;
+    border-radius: 12px;
+    border: 2px solid white;
+}

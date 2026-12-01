@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>class work</title>
+  <style>
+    :root {
+      --bg-page: #f4f5f7;
+      --text-dark: #111827;
+      --text-muted: #4b5563;
+      --placeholder: #9ca3af;
+      --blue-primary: #1d4ed8;
+      --blue-hover: #1e40af;
+      --pill-bg: #e5e7eb;
+      --pill-hover: #d1d5db;
+      --input-bg: #eef0f3;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Navbar */
+    .navbar {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      transition: all 10s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue-primary);
+    }
+
+    .btn-portfolio {
+      background-color: var(--pill-bg);
+      color: var(--text-dark) !important;
+      padding: 8px 18px;
+      border-radius: 10px;
+    }
+
+    .btn-portfolio:hover {
+      background-color: var(--pill-hover);
+    }
+
+    .btn-contact {
+      background-color: var(--blue-primary);
+      color: var(--white) !important;
+      padding: 8px 18px;
+      border-radius: 10px;
+    }
+
+    .btn-contact:hover {
+      background-color: var(--blue-hover);
+    }
+
+    /* Hero Section */
+    .hero {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 96px 40px 64px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 5.2vw, 4.35rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      max-width: 960px;
+    }
+    
+
+    .hero-title .highlight {
+      display: block;
+      color: var(--blue-primary);
+      margin-top: 4px;
+      animation: class 15s steps(37) infinite;
+      white-space: nowrap;
+      overflow: hidden;
+      
+    }
+
+    /* Email Capture Form */
+    .lead-form {
+      margin-top: 44px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .email-input {
+      width: 240px;
+      padding: 14px 18px;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      background-color: var(--input-bg);
+      border: 1px solid transparent;
+      border-radius: 10px;
+      outline: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .email-input::placeholder {
+      color: var(--placeholder);
+    }
+
+    .email-input:focus {
+      background-color: var(--white);
+      border-color: var(--blue-primary);
+    }
+
+    .btn-submit {
+      padding: 14px 24px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--white);
+      background-color: var(--blue-primary);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--blue-hover);
+    }
+
+    .btn-submit:active {
+      transform: scale(0.99);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 20px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding: 56px 20px 40px;
+      }
+
+      .email-input {
+        width: 100%;
+        max-width: 340px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="brand">Olasunkanmi</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About me</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#portfolio" class="btn-portfolio">Portfolio</a></li>
+        <li><a href="#contact" class="btn-contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <h1 class="hero-title">
+      Design, Animations that juice up your
+      <span class="highlight">Brand, Streaming.</span>
+    </h1>
+
+    <form class="lead-form" onsubmit="event.preventDefault(); alert('Thanks! We will be in touch.');">
+      <input
+        type="email"
+        class="email-input"
+        placeholder="Email Address"
+        aria-label="Email Address"
+        required
+      />
+      <button type="submit" class="btn-submit">Get in touch</button>
+    </form>
+  </main>
+
+</body>
+</html>

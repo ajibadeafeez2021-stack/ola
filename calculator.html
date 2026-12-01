@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Working Calculator using HTML CSS and jQuery</title>
+<style>
+:root{--bg:#9fdde6;--body:#1c2b3a;--screen:#ececec;--screen-text:#1c2b3a;--key:#d9d9d9;--key-text:#333;--red:#e8321a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark)
+{:root:not([data-theme="light"]){--bg:#0e1a22;--body:#1c2b3a;--screen:#d5d5d5;--key:#c4c4c4}}
+:root[data-theme="dark"]
+{--bg:#0e1a22;--screen:#d5d5d5;--key:#c4c4c4}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);display:flex;align-items:center;justify-content:center;font-family:Arial,Helvetica,sans-serif}
+.calc{background:var(--body);padding:22px;border-radius:14px;width:min(92vw,330px)}
+#display{background:var(--screen);color:var(--screen-text);height:58px;margin-bottom:22px;display:flex;align-items:center;justify-content:flex-end;padding:0 12px;font-size:26px;overflow:hidden;white-space:nowrap}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+button{border:0;border-radius:4px;background:var(--key);color:var(--key-text);font-size:20px;height:54px;cursor:pointer}
+button:active{filter:brightness(.85)}
+.red{background:var(--red);color:#fff}
+.eq{grid-column:1/-1}
+</style>
+</head>
+<body>
+<div class="calc">
+  <div id="display">0</div>
+  <div class="keys">
+    <button>7</button><button>8</button><button>9</button><button>/</button>
+    <button>4</button><button>5</button><button>6</button><button>*</button>
+    <button>1</button><button>2</button><button>3</button><button>-</button>
+    <button>.</button><button>0</button><button>+</button><button class="red" id="clear">C</button>
+    <button class="red eq" id="equals">=</button>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(function(){
+  var expr = "";
+  function show(t){ $("#display").text(t === "" ? "0" : t); }
+  $(".keys button").not("#clear,#equals").on("click", function(){
+    var k = $(this).text();
+    if (/[+\-*\/]$/.test(expr) && /[+\-*\/]/.test(k)) expr = expr.slice(0,-1);
+    expr += k;
+    show(expr);
+  });
+  $("#clear").on("click", function(){ expr = ""; show(expr); });
+  $("#equals").on("click", function(){
+    if (!expr || !/^[0-9+\-*\/.]+$/.test(expr)) return;
+    try {
+      var r = Function('"use strict";return (' + expr.replace(/[+\-*\/.]+$/,"") + ')')();
+      if (!isFinite(r)) throw 0;
+      expr = String(parseFloat(r.toPrecision(12)));
+    } catch(e){ expr = ""; show("Error"); return; }
+    show(expr);
+  });
+});
+</script>
+</body>
+</html>

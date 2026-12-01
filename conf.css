@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Tahoma;
+}
+.fence{
+    background-color: lavender;
+    position: fixed;
+    width: 200px;
+    height: 100vh;
+    padding: 20px 40px 40px 40px;
+}
+.link li{
+    list-style: none;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+.link li a{
+    text-decoration: none;
+    color: black;
+}
+.link li a i{
+    margin-right: 10px;
+}
+.link li a:hover{
+    background-color: rgb(135, 135, 229);
+    border-bottom: 3px solid white;
+    padding: 10px;
+}
+h2{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+main{
+    padding: 20px 0px 0px 300px;
+    background-color:rgb(245, 243, 243);
+    height: 97vh;
+}
+button{
+    background-color: rgb(225, 186, 186);
+    padding: 8px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 15px;
+    border: none;
+}
+input{
+    padding: 12px;
+    width: 400px;
+    border-radius: 12px;
+    border: none;
+
+}
+button:hover{
+    background-color: blue;
+    padding: 8px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 15px;
+    border: none;
+}
+select{
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    width: 200px;
+}

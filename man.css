@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    background: rgb(174, 174, 202);
+    color: rgb(253, 252, 253);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    border-bottom: 1px solid#f0f0f0;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -o.5px;
+}
+.logo img{
+    width: 100px;
+    color: wheat;
+    border-radius: 6px;
+    align-items: center;
+    font-weight: 900;
+}
+.header-right{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+}
+.header-right a{
+    text-decoration: none;
+    color: #111;
+    font-size: 15px;
+    font-weight: 500;
+}
+button{
+    cursor: pointer;
+    background: rgb(17, 17, 117);
+    padding: 11px 22px;
+    border-radius: 30px;
+
+}
+.man{
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 750px;
+    margin: 0;
+}
+.can{
+    display: inline-block;
+    background: rgb(229, 229, 243);
+    color: blue;
+    font-size: 15px;
+    border-radius: 40px;
+    padding: 8px 16px;
+}
+h1{
+    font-size: 68px;
+    line-height:1 ;
+    font-weight: 900;
+    letter-spacing: -2;
+     margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 120x;
+    flex-wrap: wrap;
+    color: black;
+}
+p{
+    padding: 30px;
+    margin-left: 10px;
+    color: rgb(41, 45, 48);
+}
+input{
+    margin-left: 100px;
+    width: 200px;
+    border-radius: 15px;
+    border: 5px black;
+    background: transparent;
+    padding: 10px;
+}
+input{
+    width: 300px;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

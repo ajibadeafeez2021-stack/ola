@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.sidebar{
+    background: blueviolet;
+    width: 300px;
+    height: 100vh;
+    color:blanchedalmond;
+    padding: 20px;
+    position: fixed;
+}
+img{
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+    margin-left: 15%;
+}
+.sidebar ul{
+list-style: none;
+padding-left: 15px;
+
+}
+.sidebar ul li{
+    padding: 12px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+main{
+    margin-left: 320px;
+    padding: 25px;
+    background: white;
+    height: 100vh;
+}
+main h3{
+    font-weight: normal;
+    margin: 20px;
+
+}
+.man i{
+    margin-right: 20px;
+
+}
+.man :hover{
+    background:orangered;
+    border-bottom: 3px solid white;
+    padding: 12px;
+
+}
+.man li a{
+    color: aqua;
+    font-size: 30px;
+}
+.kpi-container{
+    background: white;
+    padding: 12px;
+    font-size: 20px;
+    flex: 1;
+    text-align: center;
+    display: flex;
+    gap: 30px;
+}
+.kat{
+    background: navy;
+    color: white;
+    width: 250px;
+    padding: 60px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px black;
+}
+.mm{
+    background: lightblue;
+    color: black;
+    width: 250px;
+    padding: 60px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px black;
+}

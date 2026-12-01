@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>typewriter Text</title>
+    <style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        height: 100vh;
+
+    }
+    .typewriter{
+        font-size: 60px;
+        border-right:3px solid black ;
+        animation: mat 10s steps(36) infinite;
+        white-space: nowrap;
+        overflow: hidden;
+    }
+    @keyframes mat {
+        from{
+          width: 0ch;
+        }
+        to{
+            width:36ch;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="typewriter">
+        ALHAMDULILLAH RABBIL ALAMIN 
+    </div>
+</body>
+</html>
